@@ -1,5 +1,7 @@
 CHƯƠNG 22: TIẾP TỤC TRỤC ĐƯỜNG QUAY VỀ
 
+
+
 Rời khỏi mép trên triền dốc sau khoảnh khắc dừng chân cạnh tảng đá có mốc đá sẫm màu, Lâm Tĩnh xoay người theo trục đường quay về đang mở rộng trước mặt trên mặt bằng đá cao. Gió từ sườn cao thổi ngang qua khoảng trống mang theo hơi khô ráo hơn so với sườn dốc vừa vượt qua, làm lớp áo vải bám mồ hôi trên lưng anh se lại từng vệt mát lạnh thoáng qua rồi lại khô nhanh dưới ánh nắng. Anh đặt mũi gậy gỗ xuống mặt đá phẳng phía trước, dồn lực sang chân trái để giảm bớt sức nặng dồn thẳng lên cổ chân phải vẫn còn âm ỉ cơn nhức sau quãng leo dốc dài. Khi chuyển từ thế đứng nghỉ sang bước đi đầu tiên, anh không nhấc chân đột ngột mà hạ thấp trọng tâm nhẹ rồi đẩy người tiến tới theo nhịp chậm, để cơ thể làm quen dần với việc phải duy trì chuyển động ngang trên cao sau chặng leo liên tục. Mỗi bước khởi đầu đều có sự phân phối nhịp nhàng giữa điểm chống gậy phía trước, chân trái trụ lực và bàn chân phải đặt xuống có kiểm soát, giúp anh tránh bị hụt bước hay dồn toàn bộ sức nặng vào một khớp đơn lẻ ngay từ những nhịp đầu.
 
 

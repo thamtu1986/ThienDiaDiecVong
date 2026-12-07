@@ -1,5 +1,7 @@
 CHƯƠNG 25: NƠI TRÚ KHI ĐÊM XUỐNG
 
+
+
 Gió vẫn thổi ngang mặt đá khi Lâm Tĩnh rời chỗ đứng. Anh chưa bước đi ngay. Bàn tay đặt trên đầu gậy giữ nguyên một lúc, còn mũi gậy vẫn tì xuống mặt đá phẳng. Hơi thở sau quãng đường vừa rồi chưa trở lại đều đặn. Mỗi lần hít vào, lồng ngực vẫn phải nâng lên sâu hơn bình thường; lúc thở ra, cổ họng khô ráp khiến hơi đi qua có cảm giác vướng lại. Anh nuốt khan một lần, rồi thôi. Cử động ấy không làm dịu được cơn khát, cũng không thể thay cho một ngụm nước.
 
 
@@ -13,6 +15,8 @@ Lâm Tĩnh cúi nhìn chân phải. Cổ chân vẫn đau, không dữ dội đ�
 
 
 Anh thử nhấc nhẹ gót chân phải, không nâng cả bàn chân khỏi mặt đá. Cơn đau lập tức rõ hơn một chút. Anh hạ gót xuống, chờ cho cảm giác ấy lắng lại rồi mới dồn tay lên gậy. Cây gậy gỗ không làm cho chân hết đau, chỉ giúp anh có thêm một điểm tựa khi đổi trọng lượng. Anh đã dựa vào nó suốt quãng đường quay về; lúc này, nó vẫn chỉ là một vật chống đỡ bình thường, không thể thay anh gánh hết sức nặng của thân thể.
+
+
 
 Anh nhìn lại mốc đá sẫm màu phía sau. Mốc đá vẫn nằm ở nơi có thể nhận ra giữa nền địa hình đã đi qua. Nó xác nhận hướng mà anh vừa rời khỏi, cũng nhắc rằng anh đã không quay ngược về phía những khu vực khảo sát trước đó. Nhưng mốc đá không nói cho anh biết phía trước còn bao xa, cũng không thể chỉ ra từng bước chân kế tiếp. Anh không cần quay lại đó. Chỉ cần giữ nó ở phía sau và tiếp tục đối chiếu hướng đi với những gì đang hiện ra trước mắt.
 
@@ -39,6 +43,8 @@ Anh tiếp tục đi qua đoạn nền cứng. Mũi gậy dò trước một kho
 
 
 Anh nhớ lại những nơi đã đi qua trong chu kỳ khảo sát. Bãi đá nơi anh từng tìm dấu vết không đồng nghĩa với toàn bộ bờ đảo. Mỏm đá và sườn dốc anh đã kiểm tra chỉ cho biết những gì nằm trong tầm mắt và tầm tay ở những đoạn cụ thể. Khe ẩm không thành nước vẫn không thể tính là nguồn nước. Những chỗ đất và rễ cây anh nhìn thấy ở rìa triền cây bụi không đủ để xác nhận có thức ăn. Khoảng trũng từng được cân nhắc tránh qua cũng chưa từng được xác nhận là có nước hay có nguy hiểm chắc chắn. Mỗi nơi chỉ giữ lại đúng phần hiểu biết mà anh đã trực tiếp thu được.
+
+
 
 Lâm Tĩnh ngẩng đầu. Phía trước, đường nét quen thuộc đã gần hơn. Một phần địa hình từng chỉ là dáng mờ trong tầm nhìn giờ đã tách thành những đường viền rõ ràng. Anh dừng lại để đối chiếu, nhìn qua khoảng đất thấp rồi nhìn sang hướng đã chọn. Mốc đá sẫm màu vẫn ở phía sau, nơi anh đã rời đi. Nhưng những dấu hiệu địa hình gần nơi trú đang hiện ra đúng theo hướng anh đã giữ. Anh không cần quay lại kiểm tra mốc đá thêm lần nữa. Hướng đi đã được xác nhận bằng những gì đang trực tiếp ở trước mắt.
 

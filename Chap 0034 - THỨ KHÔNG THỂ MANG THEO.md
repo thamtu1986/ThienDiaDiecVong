@@ -68,6 +68,8 @@ Lâm Tĩnh đặt nó xuống.
 
 Ở lại đồng nghĩa với việc tiếp tục chờ một nguồn nước chưa xác định, trong một nơi không thể giữ ấm tốt, với thức ăn đã hết. Rời đi đồng nghĩa với việc phải dùng sức đi qua địa hình mà hắn chưa biết, mang theo ít đồ hơn, và có thể không tìm được nơi trú trước khi trời tối.
 
+
+
 Cả hai đều không phải lựa chọn tốt.
 
 
@@ -161,6 +163,8 @@ Hắn cắt ngắn một đoạn bằng cách bẻ ở những chỗ đã nứt.
 
 
 Hắn không biết bên ngoài có vật liệu nào tốt hơn. Nhưng nếu mang theo tất cả, hắn sẽ phải tiêu hao sức để giữ những thứ chưa chắc cần.
+
+
 
 Đến những hòn đá, hắn không tháo toàn bộ.
 
@@ -540,6 +544,8 @@ Một bước.
 
 Rồi bước tiếp theo.
 
+
+
 Khi rời khỏi nền trú, hắn không quay đầu ngay. Hắn đi đến đoạn đá bằng phẳng trước, dừng lại, nhìn về phía sau. Chỗ chắn gió nằm giữa những mảng đá, thấp và không dễ nhận ra nếu đứng xa. Hai hòn đá đánh dấu còn nhìn thấy.
 
 
@@ -585,6 +591,4 @@ Con đường phía trước vẫn bị đá che khuất.
 
 
 Hắn chỉ có thể đi đến nơi nhìn thấy tiếp theo.
-
-
 

@@ -4,6 +4,8 @@ CHƯƠNG 20: HƯỚNG VỀ MỐC ĐÁ SẪM MÀU
 
 Đứng tại chỗ trống sát rìa ngoài triền cây bụi, Lâm Tĩnh giữ nguyên thế đứng cảnh giác, không bước thêm một bước nào vào tầng lá xanh sẫm che khuất tầm nhìn phía trước. Suốt quãng đường từ bờ đá rêu, qua triền đá dốc xuống chân vách đá thấp rồi men theo mép ngoài mảng cây bụi dày, những điểm có thể tiếp cận an toàn ở chân vách và sát rìa bụi cây đều không cho thấy dấu hiệu nguồn nước hay thức ăn sử dụng được, vết hằn mờ nhạt không đủ căn cứ xác định loài hay thời điểm, còn phần bên trong dải cây bụi dày đặc vẫn khuất tầm nhìn và chưa hề được bước vào kiểm tra.
 
+
+
 Lâm Tĩnh dành vài nhịp đứng yên giữa luồng gió nhẹ lướt ngang mép bụi cây, đặt các dữ liệu thực địa vừa thu nhận bên cạnh trạng thái thật của cơ thể để cân nhắc bước đi tiếp theo. Hơi nóng ban ngày phả lên từ nền đất đá khô ráo, mồ hôi rịn ẩm sau gáy và dọc sống lưng làm lớp áo mỏng dính nhẹ, còn cuống họng khô khốc khiến mỗi lần thở đều mang theo cảm giác rát khô rõ rệt hơn lúc rời chân vách đá thấp. Cổ chân và cẳng chân phải âm ỉ nhức mỏi sau chuỗi bước dò dẫm trên nền đá sỏi và đất gồ ghề, trong khi vùng hông sườn phải cùng bả vai trái vẫn tức nặng theo từng nhịp thở sâu hay cử động xoay người. Một bên là rìa ngoài đã kiểm tra nhưng không cho thấy manh mối rõ ràng về nước hay thức ăn cùng tầng cây bụi rậm rạp chưa thể xác minh độ an toàn; bên kia là lượng thể lực đã tiêu hao đáng kể và quãng đường quay trở lại còn dài. Phép đối chiếu ấy cho thấy việc tiếp tục dò tìm sẽ tiêu tốn sức lực vào nơi không có cơ sở bảo đảm, khiến quyết định dừng khảo sát mở rộng lúc này trở nên dứt khoát.
 
 

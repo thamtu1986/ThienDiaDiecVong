@@ -92,6 +92,8 @@ Ngay sau đó, một ít bụi rơi xuống từ mép đá.
 
 Hắn ngẩng nhìn. Phần trên không có gì rõ. Hắn thử chạm nhẹ bằng gậy, chỉ một lần. Không có mảnh lớn rơi, nhưng bụi tiếp tục rời ra. Hắn không chạm nữa. Nếu mái đá có phần vụn, việc đẩy hoặc gõ có thể khiến chúng rơi thêm. Hắn dịch chỗ nằm sang một bên, tránh khu vực ngay dưới mép đó.
 
+
+
 Việc dịch chuyển khiến hắn phải dùng chân trái nhiều hơn. Khi ngồi xuống, cơn mỏi đã dâng đến bắp chân. Hắn thả lỏng, chờ một lúc rồi mới kéo cỏ khô về vị trí mới. Khoảng nằm hẹp hơn, nhưng tránh được phần bụi vừa rơi. Hắn không cố làm nó rộng thêm.
 
 
@@ -133,6 +135,8 @@ Cơn khát khiến miệng khô. Hắn nuốt, nhưng không có gì làm dịu.
 
 
 Hắn nằm xuống lần nữa, lần này kê phần cỏ khô dưới vai và tránh mép vách. Chân phải duỗi vừa đủ, chân trái hơi co. Tư thế không hoàn toàn thoải mái, nhưng giảm được sức kéo ở mắt cá. Hắn kéo một ít cỏ lên phía thân, không phủ kín mặt. Nếu gió đổi, hắn còn có thể nhận ra.
+
+
 
 Gần sáng, lạnh bắt đầu rút chậm.
 

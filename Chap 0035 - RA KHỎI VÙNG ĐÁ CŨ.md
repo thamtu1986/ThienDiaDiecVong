@@ -56,6 +56,8 @@ Hắn men theo phần gờ nổi.
 
 Đến chỗ dải đá bị ngắt, hắn dừng lại lâu hơn. Phía dưới có một khoảng lõm, bên kia là mặt đá dựng nghiêng. Hắn không nhìn thấy toàn bộ nền bên dưới. Nếu bước xuống, hắn có thể phải dùng tay giữ thân người; nếu chân phải trượt, việc quay lên sẽ khó hơn nhiều.
 
+
+
 Hắn thử đưa cành ra xa.
 
 

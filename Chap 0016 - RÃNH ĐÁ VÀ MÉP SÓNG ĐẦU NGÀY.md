@@ -1,5 +1,7 @@
 CHƯƠNG 16: RÃNH ĐÁ VÀ MÉP SÓNG ĐẦU NGÀY
 
+
+
 Ánh sáng ban mai lan dọc theo dải đá ven bờ, hắt lên những mảng đá xám ẩm ướt và các rãnh nước nông ngay sát mép sóng vỗ đều. Lâm Tĩnh dừng chân trên một phiến đá nhám hơi dốc, tay phải ghì chặt đầu cành cây khô làm gậy dò đường, mắt quét nhanh qua ranh giới giữa lớp đá khô có độ bám tốt và mặt đá trơn bóng bị nước biển liếm qua. Vật chứa nước vẫn ở lại nơi trú trên gờ đá thấp, chèn hai viên đá và phủ mảnh vải khô sau ngụm nước dè sẻn lúc rạng sáng; bên hông hay sau lưng hắn không có thêm túi đựng hay dụng cụ nào ngoài chiếc gậy gỗ khô.
 
 

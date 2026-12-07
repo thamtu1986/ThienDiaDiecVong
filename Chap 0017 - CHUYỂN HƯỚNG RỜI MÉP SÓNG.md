@@ -1,5 +1,7 @@
 CHƯƠNG 17: CHUYỂN HƯỚNG RỜI MÉP SÓNG
 
+
+
 Nắng sớm đã lên cao quá một tầm tay trên mặt biển phía đông, hắt xuống dải đá ven bờ thứ ánh sáng vàng nhạt làm lộ rõ từng vệt muối khô trắng mờ bám dọc các khe trũng thấp. Lâm Tĩnh đứng yên trên phiến đá nhám khô ráo, bàn tay phải siết nhẹ đầu cành cây khô dùng làm gậy dò đường, mắt nhìn lướt qua quãng bờ vừa đi qua rồi ngoái lại phía gờ đá thấp nơi chỗ trú tạm của hắn nằm khuất sau mấy tảng đá lớn.
 
 
@@ -38,7 +40,11 @@ Lâm Tĩnh dừng lại dưới bóng râm hẹp của một tảng đá lớn n
 
 Hướng về phía chân vách đá thấp có ưu thế rõ ràng về khả năng tìm kiếm tài nguyên cạn: những kẽ nứt dọc chân vách đá thường là nơi giữ lại độ ẩm ban đêm hoặc dẫn dòng nước rỉ từ tầng đá cao hơn xuống, nếu có; đồng thời, các bụi cây lá cứng và đám cỏ mọc bám trong kẽ đất sỏi cũng mở ra khả năng kiểm tra lá, rễ hoặc dấu vết côn trùng nhỏ mà dải tàn dư ven biển không có. Tuy nhiên, khu vực chân vách đá bị che khuất tầm nhìn rộng, và nếu tiến sâu vào các khe hẹp giữa đá tảng mà chưa nắm rõ cấu trúc lối đi, việc quay trở ra khi thể lực giảm sút sẽ tốn nhiều sức hơn.
 
+
+
 Ngược lại, mỏm đá cao bên phải không hứa hẹn nguồn nước hay thức ăn ngay tại chỗ, nhưng chỉ cách vị trí hiện tại một quãng ngắn và có độ dốc vừa phải. Từ trên cao nhìn xuống, hắn có thể xác định lại tương quan vị trí giữa nơi trú trên gờ đá thấp, dải đá ven bờ đã khảo sát, khu vực chân vách đá phía trước và cả phần địa hình sâu hơn trên đảo, tránh tình trạng đi mò mẫm từng đoạn ngắn trong khi thể lực đang hao hụt nhanh.
+
+
 
 Cân nhắc giữa hai phương án, Lâm Tĩnh nhận ra việc lao ngay vào lục soát chân vách đá khi chưa nhìn rõ tổng thể địa hình phía trước sẽ dễ lặp lại sai lầm tiêu hao sức lực như ở mép sóng. Hắn quyết định tận dụng quãng ngắn lên mỏm đá cao để quan sát định vị trước, sau đó mới hạ xuống kiểm tra khu vực chân vách đá thấp trên đường quay về hướng nơi trú—vừa thu thập thêm dữ liệu địa hình, vừa giữ lộ trình khép kín để không bị kéo quá xa khỏi bình nước dự trữ.
 

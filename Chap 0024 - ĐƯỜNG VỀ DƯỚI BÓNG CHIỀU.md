@@ -20,6 +20,8 @@ Anh không thể từ đó kết luận rằng cổ chân đã ổn. Một lần
 
 Sau khi kiểm tra tư thế, anh mới bắt đầu rời vạt đá. Chân trái nhích trước một khoảng ngắn, bàn chân không rời nền quá cao. Anh đặt gót xuống trước, rồi từ từ hạ phần còn lại của bàn chân, để cảm nhận mặt đá dưới đế giày. Đầu gậy được rút khỏi hốc nhỏ sau khi anh đã chuyển bớt trọng lượng sang chân trái. Anh đưa gậy lên, tìm một điểm chống gần hơn ở phía trước, nơi mặt nền có thể nhìn thấy rõ. Đầu gậy chạm xuống, anh ấn thử vừa đủ để biết nó không nằm trên một lớp sỏi rời. Khi điểm chống đã ổn định, chân phải mới theo lên.
 
+
+
 Bước đầu tiên không nhẹ nhàng như anh mong muốn. Khi chân phải rời khỏi vạt đá, cơn đau âm ỉ ở cổ chân rõ hơn trong một thoáng. Anh lập tức giảm biên độ chuyển động, không cố đưa chân qua xa. Mũi giày chạm nền trước, rồi gót chân hạ xuống chậm rãi. Anh giữ gậy ở phía trước và hơi chếch sang bên, để khi chân phải nhận lực, bàn tay có thể chia bớt sức nặng sang thân gậy. Động tác ấy khiến tốc độ chậm hơn, nhưng giúp anh không phải đặt cược toàn bộ thăng bằng vào một bên chân. Anh đứng lại sau bước thứ nhất, đợi cảm giác đau trở về mức âm ỉ ban đầu rồi mới tiếp tục.
 
 
@@ -45,6 +47,8 @@ Khi ngẩng lên, anh thấy mốc đá sẫm màu vẫn nằm phía sau, ở v�
 
 
 Có đoạn mặt đá hơi nghiêng, khiến hông sườn phải căng lên khi anh giữ thăng bằng. Anh nghiêng đầu gậy về phía thuận tay, điều chỉnh vị trí chống để thân người không đổ dồn sang chân phải. Bàn chân trái nhận phần lớn sức nặng trong lúc chân phải tìm chỗ đặt xuống. Động tác không hoàn toàn thoải mái; bắp chân vẫn nặng, còn vai trái nhói mỏi khi phải giữ gậy lâu. Anh dừng lại sau khi đứng vững, thả lỏng cánh tay trong chốc lát. Cảm giác mỏi cũ vẫn còn, nhưng chưa xuất hiện cơn đau mới. Anh tiếp tục dè dặt, không ép cơ thể vượt quá khả năng vừa được kiểm tra.
+
+
 
 Anh tiếp tục di chuyển theo hướng đã chọn. Mặt nền thay đổi từng đoạn, nhưng không có chỗ nào buộc anh phải mở một cuộc khảo sát riêng. Khi gặp một khoảng sỏi rời, anh giảm bước, đặt gậy xuống phần đá chắc hơn đã nhìn thấy, rồi mới đưa chân qua. Sỏi lăn nhẹ dưới đế giày, khiến anh giữ nguyên tư thế cho đến khi bàn chân ổn định. Anh không giẫm mạnh để nén lớp sỏi, cũng không thử đi sâu vào vùng nền bên cạnh. Chỉ cần vượt qua phần đang nằm ngay trên trục quay về. Khi đã đứng vững ở phía bên kia, anh mới chuyển đầu gậy lên trước và tiếp tục.
 

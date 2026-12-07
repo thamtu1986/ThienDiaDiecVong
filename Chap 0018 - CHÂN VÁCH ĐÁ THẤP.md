@@ -1,5 +1,7 @@
 CHƯƠNG 18: CHÂN VÁCH ĐÁ THẤP
 
+
+
 Mũi gậy gỗ chạm xuống bậc đá thấp đầu tiên phát ra tiếng gõ khô khốc, trầm hơn hẳn âm vang sắc lạnh trên những phiến đá trơn sát mép sóng. Lâm Tĩnh giữ nguyên thế đứng nghiêng một nhịp, đợi cổ chân phải chịu đủ sức nặng của thân trên rồi mới thu chân trái bước theo. Gió biển thổi tạt ngang từ phía sau lưng giảm đi đáng kể khi vai anh hạ thấp qua sống đá gồ. Không còn tiếng sóng vỗ dội liên hồi vào mặt đá rêu, thay vào đó là tiếng lá khô cọ vào nhau xào xạc mỗi khi có luồng gió lùa qua khe hẹp.
 
 

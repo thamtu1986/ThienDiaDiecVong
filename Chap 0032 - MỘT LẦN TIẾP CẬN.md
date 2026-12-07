@@ -56,6 +56,8 @@ Trước tiên, hắn muốn biết đoạn đất giữa mình và mảng nền
 
 Hắn thử thêm ở một điểm khác, cách đó không xa. Lần này đầu gậy chạm mặt đá ngay. Hắn dùng tay giữ cây gậy, không kéo mạnh, rồi nhìn hai vị trí cạnh nhau. Chúng không giống nhau. Một chỗ có lớp vụn mỏng, chỗ kia có bụi tích lại sâu hơn. Từ xa, cả hai đều chỉ là một mảng màu nhạt.
 
+
+
 Hắn có thể vòng qua.
 
 
@@ -73,6 +75,8 @@ Lâm Tĩnh lùi lại một bước, trở về điểm có nền rộng. Hắn 
 
 
 Hắn quyết định thử đoạn vòng.
+
+
 
 Bước đầu, hắn đặt cây gậy lên mặt đá, ấn nhẹ. Không có chuyển động. Hắn đưa chân trái tới, giữ thân người thẳng hơn, rồi mới dịch chân phải. Mắt cá căng nhưng không tăng đột ngột. Hắn nghỉ một nhịp, tiếp tục.
 
